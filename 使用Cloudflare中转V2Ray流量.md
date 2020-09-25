@@ -81,7 +81,7 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 <blockquote>
 <p>V2Ray 客户端使用教程：<br />
 Windows<br />
-<a href="https://github.com/233boy/v2ray/wiki/V2RayN%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2RayN使用教程</a></p>
+<a href="https://github.com/jhgongfu/v2ray/wiki/V2RayN%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2RayN使用教程</a></p>
 </blockquote>
 
 <div class="post-ad">
